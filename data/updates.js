@@ -7,6 +7,18 @@
 // date is ISO (YYYY-MM-DD). version is optional: posts without one show the project instead.
 window.MINESA_UPDATES = [
   {
+    slug: "2026-11-26",
+    date: "2026-11-26",
+    project: "Dungeon Blitz R",
+    image: "assets/updates/2026-11-26-cover.webp",
+    imageWidth: 1403,
+    imageHeight: 1121,
+    imageAlt: "Sentinel, Justicar & Templar as \"Waiting for the Stage, Richard Caton Woodville, 1851. oil on canvas\"",
+    title: "Guild War, Sentinel and Templar reworks, and bursts that land in full",
+    summary: "Guild War opens with its own lane arena, the Sentinel and Templar get full reworks, the Gear Manager holds 20 sets, and mobs no longer heal back mid-fight.",
+    body: "data/updates/2026-11-26.md",
+  },
+  {
     slug: "2026-11-19",
     date: "2026-11-19",
     project: "Dungeon Blitz R",
