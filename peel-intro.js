@@ -104,6 +104,7 @@
 
   addEventListener("keydown", (event) => {
     if (!document.contains(intro) || opening) return;
+    if (document.querySelector("dialog[open]")) return;
 
     if (event.key === "Tab") {
       const active = document.activeElement;
