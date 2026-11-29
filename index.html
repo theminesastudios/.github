@@ -45,6 +45,7 @@
     </script>
     <link rel="stylesheet" href="style.css?v=16" />
     <link rel="stylesheet" href="feedback.css?v=14" />
+    <link rel="stylesheet" href="peel-intro.css?v=1" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -54,6 +55,7 @@
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
     <script type="module" src="feedback.js?v=13"></script>
     <script src="logo-hop.js?v=1" defer></script>
+    <script src="peel-intro.js?v=1" defer></script>
   </head>
   <body>
     <div class="loader" id="loader" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100">
@@ -157,6 +159,26 @@
         document.readyState === "complete" ? finish() : addEventListener("load", finish, { once: true });
       })();
     </script>
+    <div class="peel-intro" id="peel-intro" aria-label="Sticker-wrapped introduction">
+      <div class="peel-intro__half peel-intro__half--top" aria-hidden="true"></div>
+      <div class="peel-intro__half peel-intro__half--bottom" aria-hidden="true"></div>
+
+      <img class="peel-intro__sticker peel-intro__sticker--gm" src="./assets/member_assets/sticker_neo_gm.png" alt="" width="186" height="276" />
+      <img class="peel-intro__sticker peel-intro__sticker--daisy" src="./assets/member_assets/sticker_mica_daisy.png" alt="" width="67" height="65" />
+      <img class="peel-intro__sticker peel-intro__sticker--mushroom" src="./assets/member_assets/sticker_mica_mushroom.png" alt="" width="107" height="121" />
+      <img class="peel-intro__sticker peel-intro__sticker--stamp" src="./assets/member_assets/sticker_neo_stamp.png" alt="" width="281" height="256" />
+      <img class="peel-intro__sticker peel-intro__sticker--smile" src="./assets/member_assets/sticker_mica_smile.png" alt="" width="108" height="108" />
+      <img class="peel-intro__sticker peel-intro__sticker--ita" src="./assets/member_assets/sticker_mica_ita.png" alt="" width="128" height="192" />
+
+      <div class="peel-intro__strip" role="presentation">
+        <button class="peel-intro__pull" type="button" aria-label="Pull to open the website">
+          <span class="peel-intro__arrow" aria-hidden="true">→</span>
+          <span>Pull to open</span>
+        </button>
+      </div>
+      <button class="peel-intro__skip" type="button">Skip</button>
+    </div>
+
     <nav class="site-nav" aria-label="Main">
       <a class="site-nav__item site-nav__item--team" href="./team.html">
         <img src="./assets/navigation-assets/TEAM%20STAMP.svg" alt="" width="50" height="50" />
