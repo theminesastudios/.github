@@ -17,6 +17,8 @@
     return;
   }
 
+  intro.hidden = false;
+
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const openDuration = reducedMotion ? 30 : 720;
   let startX = 0;

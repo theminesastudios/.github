@@ -159,7 +159,7 @@
         document.readyState === "complete" ? finish() : addEventListener("load", finish, { once: true });
       })();
     </script>
-    <div class="peel-intro" id="peel-intro" aria-label="Sticker-wrapped introduction">
+    <div class="peel-intro" id="peel-intro" role="dialog" aria-modal="true" aria-label="Sticker-wrapped introduction" hidden>
       <div class="peel-intro__half peel-intro__half--top" aria-hidden="true"></div>
       <div class="peel-intro__half peel-intro__half--bottom" aria-hidden="true"></div>
 
