@@ -27,6 +27,7 @@
   let dragging = false;
   let moved = false;
   let opening = false;
+  let suppressClickUntil = 0;
 
   function markSeen() {
     try {
@@ -85,19 +86,19 @@
     if (!dragging || opening) return;
     dragging = false;
     if (strip.hasPointerCapture(event.pointerId)) strip.releasePointerCapture(event.pointerId);
+    if (moved) suppressClickUntil = performance.now() + 350;
     Math.abs(drag) > 92 ? open() : reset();
   }
 
   strip.addEventListener("pointerup", release);
   strip.addEventListener("pointercancel", release);
 
-  strip.addEventListener("click", () => {
-    if (!moved) open();
-  });
+  function clickOpen() {
+    if (performance.now() >= suppressClickUntil) open();
+  }
 
-  pull.addEventListener("click", () => {
-    if (!moved) open();
-  });
+  strip.addEventListener("click", clickOpen);
+  pull.addEventListener("click", clickOpen);
 
   skip.addEventListener("click", open);
 
