@@ -116,6 +116,6 @@
       return;
     }
 
-    if (event.key === "Escape") open();
+    if (event.key === "Escape" && !document.getElementById("loader")) open();
   });
 })();
