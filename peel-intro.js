@@ -38,6 +38,8 @@
   if (document.getElementById("loader")) document.addEventListener("loader:done", focusIntro, { once: true });
   else focusIntro();
 
+  document.getElementById("feedback")?.addEventListener("close", focusIntro);
+
   function markSeen() {
     try {
       sessionStorage.setItem("minesa-peel-intro", "seen");
