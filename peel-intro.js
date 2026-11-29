@@ -29,6 +29,15 @@
   let opening = false;
   let suppressClickUntil = 0;
 
+  function focusIntro() {
+    if (!opening && document.contains(intro) && !document.querySelector("dialog[open]")) {
+      pull.focus({ preventScroll: true });
+    }
+  }
+
+  if (document.getElementById("loader")) document.addEventListener("loader:done", focusIntro, { once: true });
+  else focusIntro();
+
   function markSeen() {
     try {
       sessionStorage.setItem("minesa-peel-intro", "seen");
