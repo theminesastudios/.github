@@ -102,6 +102,20 @@
   skip.addEventListener("click", open);
 
   addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && !opening && document.contains(intro)) open();
+    if (!document.contains(intro) || opening) return;
+
+    if (event.key === "Tab") {
+      const active = document.activeElement;
+      if (event.shiftKey && (active === pull || !intro.contains(active))) {
+        event.preventDefault();
+        skip.focus();
+      } else if (!event.shiftKey && (active === skip || !intro.contains(active))) {
+        event.preventDefault();
+        pull.focus();
+      }
+      return;
+    }
+
+    if (event.key === "Escape") open();
   });
 })();
