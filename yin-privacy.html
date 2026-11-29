@@ -23,7 +23,10 @@
   <body>
     <header class="yin-header">
       <a class="u-logo" href="./index.html" aria-label="The Minesa Studios home">
-        <img src="./assets/navigation-assets/Logo.svg" alt="" width="52" height="51" />
+        <picture>
+          <source srcset="./assets/navigation-assets/Logo-black.svg" media="(prefers-color-scheme: light)" />
+          <img src="./assets/navigation-assets/Logo.svg" alt="" width="52" height="51" />
+        </picture>
       </a>
       <nav class="site-nav" aria-label="Main">
         <a class="site-nav__item site-nav__item--team" href="./team.html">
@@ -82,7 +85,7 @@
         <ul>
           <li><code>/disconnect</code> deletes all of your data.</li>
           <li>Removing the App from your Discord profile stops us from reaching Discord on your behalf.</li>
-          <li>You can revoke Yin's OAuth2 access in Discord Settings → Authorized Apps; deletion follows automatically once tokens stop working.</li>
+          <li>You can revoke Yin's OAuth2 access in Discord Settings → Authorized Apps — your card stops updating, but stored data is deleted only through <code>/disconnect</code> or a deletion request to <a href="mailto:support@theminesa.studio">support@theminesa.studio</a>.</li>
         </ul>
 
         <h2>Children</h2>
