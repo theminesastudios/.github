@@ -90,9 +90,9 @@ main.yin-main {
   transform: rotate(3deg);
 }
 
-@media (prefers-color-scheme: light) {
-  .yin-links li a:hover {
-    color: #1b1b1b;
+@media (max-width: 768px) {
+  .yin-links .link-name {
+    display: inline;
   }
 }
 
