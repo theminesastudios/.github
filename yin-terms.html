@@ -23,7 +23,10 @@
   <body>
     <header class="yin-header">
       <a class="u-logo" href="./index.html" aria-label="The Minesa Studios home">
-        <img src="./assets/navigation-assets/Logo.svg" alt="" width="52" height="51" />
+        <picture>
+          <source srcset="./assets/navigation-assets/Logo-black.svg" media="(prefers-color-scheme: light)" />
+          <img src="./assets/navigation-assets/Logo.svg" alt="" width="52" height="51" />
+        </picture>
       </a>
       <nav class="site-nav" aria-label="Main">
         <a class="site-nav__item site-nav__item--team" href="./team.html">
@@ -45,7 +48,7 @@
       <div class="yin-legal">
         <p>
           Yin ("the App") is a Discord app operated by The Minesa Studios ("we", "us"). By installing or using
-          the App you agree to these terms. If you don't, remove the App and run <code>/disconnect</code>.
+          the App you agree to these terms. If you don't, run <code>/disconnect</code> and remove the App.
         </p>
 
         <h2>What the App does</h2>
@@ -72,7 +75,9 @@
         <h2>Stopping</h2>
         <p>
           Run <code>/disconnect</code> in Discord to revoke our access and delete your data, per the
-          <a href="./yin-privacy.html">Privacy Policy</a>.
+          <a href="./yin-privacy.html">Privacy Policy</a>. Run it before removing the App — the command
+          is only available while Yin is installed. If you already removed it, email
+          <a href="mailto:support@theminesa.studio">support@theminesa.studio</a> to have your data deleted.
         </p>
 
         <h2>Disclaimer and liability</h2>
