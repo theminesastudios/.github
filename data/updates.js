@@ -7,6 +7,18 @@
 // date is ISO (YYYY-MM-DD). version is optional: posts without one show the project instead.
 window.MINESA_UPDATES = [
   {
+    slug: "2026-12-03",
+    date: "2026-12-03",
+    project: "Dungeon Blitz R",
+    image: "assets/updates/2026-12-03-cover.webp",
+    imageWidth: 1684,
+    imageHeight: 934,
+    imageAlt: "Three goblins camping beside a forest river, painted in a classical oil-painting style",
+    title: "Level 115, the Vanity Set and World chat",
+    summary: "The level cap rises to 115, the Gear Manager gains a cosmetic Vanity Set, World chat connects players across dungeon servers, and busy fights run smoother.",
+    body: "data/updates/2026-12-03.md",
+  },
+  {
     slug: "2026-11-26",
     date: "2026-11-26",
     project: "Dungeon Blitz R",
