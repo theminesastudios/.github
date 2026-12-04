@@ -71,10 +71,9 @@ window.MINESA_UPDATES = [
     date: "2026-10-29",
     project: "Dungeon Blitz R",
     image: "assets/updates/2026-10-29-cover.webp",
-    imageWidth: 1347,
-    imageHeight: 813,
-    imageAlt:
-      "A painting of a couple walking a white dog on a leash along a coastal path lined with red autumn trees and a wooden fence, looking out over a blue sea toward hills.",
+    imageWidth: 1688,
+    imageHeight: 932,
+    imageAlt: "A painting of a seaside stone tower at sunset, with a cloaked child watching sheep on the grassy cliffs",
     title: "Legends' Inn guild raid, Neo's quests and Dread gates",
     summary:
       "Legends' Inn opens every Wednesday as a guild raid, Neo hands out daily and weekly quests, five regions get Dread gates, skill upgrades are instant and you can teleport from the map.",
