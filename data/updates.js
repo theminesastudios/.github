@@ -14,8 +14,8 @@ window.MINESA_UPDATES = [
     imageWidth: 1684,
     imageHeight: 934,
     imageAlt: "Three goblins camping beside a forest river, painted in a classical oil-painting style",
-    title: "Level 115, the Vanity Set and World chat",
-    summary: "The level cap rises to 115, the Gear Manager gains a cosmetic Vanity Set, World chat connects players across dungeon servers, and busy fights run smoother.",
+    title: "The Vanity Set and World chat",
+    summary: "The Gear Manager gains a cosmetic Vanity Set, World chat connects players across dungeon servers, and busy fights run smoother.",
     body: "data/updates/2026-12-03.md",
   },
   {
